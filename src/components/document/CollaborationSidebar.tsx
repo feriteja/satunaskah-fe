@@ -283,10 +283,10 @@ function CommentsTab({
 
       <hr />
 
-      {comments.length === 0 ? (
+      {!comments || comments?.length === 0 ? (
         <p className="text-sm text-gray-400 italic">No comments yet.</p>
       ) : (
-        comments.map((comment) => {
+        comments?.map((comment) => {
           const userEmail = getUserEmail(comment.user_id);
           const isAuthor = currentUser?.id === comment.user_id;
 
