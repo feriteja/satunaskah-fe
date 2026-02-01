@@ -84,3 +84,16 @@
     padding: 32px !important;
   }
 }
+
+/* Comment Styles */
+[class^="comment-"] {
+  background-color: #fff740; /* Yellow highlight */
+  border-bottom: 2px solid #e6c200;
+  cursor: pointer;
+}
+
+/* Optional: Style resolved comments differently */
+[class^="comment-"].resolved {
+  background-color: #e0e0e0;
+  border-bottom: none;
+}
